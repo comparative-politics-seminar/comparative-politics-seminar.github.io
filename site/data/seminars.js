@@ -1,5 +1,5 @@
 window.SEMINAR_DATA = {
-  "updated": "2026-10-24T09:18:27.626Z",
+  "updated": "2026-12-09T17:00:10.697Z",
   "settings": {
     "name": "Comparative Politics Seminar",
     "department": "Department of Political Science",
@@ -1371,7 +1371,7 @@ window.SEMINAR_DATA = {
       "notes": []
     },
     {
-      "id": "cps-2027-02-09@comparative-politics-seminar.github.io-2027-02-09",
+      "id": "7671mm1hfr18nqcl7vak5b995e@google.com-2027-02-09",
       "date": "2027-02-09",
       "weekday": "Tuesday",
       "start": "11:45",
@@ -1379,8 +1379,8 @@ window.SEMINAR_DATA = {
       "term": "2027-spring",
       "people": [
         {
-          "name": "Annekatrin Deglow & Hanne Fjelde",
-          "affiliation": "Uppsala University"
+          "name": "Diane Sainsbury",
+          "affiliation": "Stockholm University"
         }
       ],
       "speakerTBA": false,
@@ -1535,6 +1535,28 @@ window.SEMINAR_DATA = {
         {
           "name": "Carina Mood",
           "affiliation": "Stockholm University"
+        }
+      ],
+      "speakerTBA": false,
+      "title": null,
+      "coauthors": null,
+      "cancelled": false,
+      "joint": false,
+      "online": false,
+      "room": null,
+      "notes": []
+    },
+    {
+      "id": "cps-2027-02-09@comparative-politics-seminar.github.io-2027-05-18",
+      "date": "2027-05-18",
+      "weekday": "Tuesday",
+      "start": "11:45",
+      "end": "12:45",
+      "term": "2027-spring",
+      "people": [
+        {
+          "name": "Annekatrin Deglow & Hanne Fjelde",
+          "affiliation": "Uppsala University"
         }
       ],
       "speakerTBA": false,
