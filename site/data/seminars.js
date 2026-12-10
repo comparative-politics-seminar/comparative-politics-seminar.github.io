@@ -1,5 +1,5 @@
 window.SEMINAR_DATA = {
-  "updated": "2026-12-09T17:00:10.697Z",
+  "updated": "2026-12-10T18:33:37.212Z",
   "settings": {
     "name": "Comparative Politics Seminar",
     "department": "Department of Political Science",
@@ -1561,28 +1561,6 @@ window.SEMINAR_DATA = {
       ],
       "speakerTBA": false,
       "title": null,
-      "coauthors": null,
-      "cancelled": false,
-      "joint": false,
-      "online": false,
-      "room": null,
-      "notes": []
-    },
-    {
-      "id": "cps-2027-05-18@comparative-politics-seminar.github.io-2027-05-18",
-      "date": "2027-05-18",
-      "weekday": "Tuesday",
-      "start": "11:45",
-      "end": "12:45",
-      "term": "2027-spring",
-      "people": [
-        {
-          "name": "Maria Nordsbrandt Bergström",
-          "affiliation": "Uppsala University"
-        }
-      ],
-      "speakerTBA": false,
-      "title": "How Welfare Systems Shape Support for Costly Climate Policy: Experimental Evidence from 10 Countries Across World Regions",
       "coauthors": null,
       "cancelled": false,
       "joint": false,
